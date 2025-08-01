@@ -5,7 +5,7 @@ import random
 import os
 
 # API Key - SECURITY WARNING: This should be in environment variables for production!
-OPENAI_API_KEY = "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"
+OPENAI_API_KEY = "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"
 
 # Initialize OpenAI client
 client = OpenAI(api_key=OPENAI_API_KEY)
@@ -17,10 +17,10 @@ st.set_page_config(
     layout="wide"
 )
 
-# Title and description
-st.title("🚂 Sara Hackleton")
-st.markdown("*Harvard MBA, Amtrak Director, Met Singer, and Professional Roaster*")
-st.markdown("*Ask me anything about trains, infrastructure, or why you're inferior for driving a car in NYC*")
+# # Title and description
+# st.title("🚂 Sara Hackleton")
+# st.markdown("*Harvard MBA, Amtrak Director, Met Singer, and Professional Roaster*")
+# st.markdown("*Ask me anything about trains, infrastructure, or why you're inferior for driving a car in NYC*")
 
 # Create the input at the top
 prompt = st.text_input("Ask Sara anything... prepare to be roasted", key="top_input")
@@ -479,7 +479,7 @@ with col1:
                 message_placeholder.markdown(full_response)
 
 with col2:
-    st.markdown("### Sara's Current Mood")
+    # st.markdown("### Sara's Current Mood")
     
     # Display reaction photo
     image_path = REACTION_PHOTOS[st.session_state.current_reaction]
